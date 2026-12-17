@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "NelsonKosterlitzXY",
+  "theorem_names": [
+    "NelsonKosterlitzXY.target1_dirichlet_duality_and_basic_upsilon",
+    "NelsonKosterlitzXY.target2_hyperbolic_ode_and_lyapunov_tail",
+    "NelsonKosterlitzXY.target3_shrinking_window_and_cusp_amplitude",
+    "NelsonKosterlitzXY.target4_gapped_decay_and_c1_regularity",
+    "NelsonKosterlitzXY.target5_nk_jump_cusp_c1_reduction",
+    "NelsonKosterlitzXY.target6_bessel_contour_mgf_and_villain_mgf",
+    "NelsonKosterlitzXY.target7_jacobi_theta_poisson_and_square_torus_jump",
+    "NelsonKosterlitzXY.target8_two_stage_restoration_and_winding_limit",
+    "NelsonKosterlitzXY.target9_villain_critical_matrix_and_low_temp_asymptotics",
+    "NelsonKosterlitzXY.target10_torus_jump_low_temp_and_villain_assembly"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
