@@ -101,7 +101,7 @@
 
 \title[The Nelson--Kosterlitz (1977) Universal Jump Equals $2/\pi$]{The Nelson--Kosterlitz (1977) Universal Jump Equals $2/\pi$ in Two-Dimensional XY and Villain Models}
 \author{Dave Goel}
-\dedicatory{\normalfont\footnotesize First version: December 14, 2026. This version: December 15, 2026.}
+\dedicatory{\normalfont\footnotesize First version: December 14, 2026. This version: December 17, 2026.}
 \subjclass[2020]{Primary 82B20, 82B26; Secondary 60K35, 82B28}
 \keywords{XY model, Villain model, Berezinskii--Kosterlitz--Thouless transition, Nelson--Kosterlitz universal jump, helicity modulus, renormalization group, imaginary Gaussian multiplicative chaos}
 
@@ -121,7 +121,7 @@ The two-dimensional planar XY model on the square lattice $\bZ^2$ assigns to eac
 \begin{figure}[t!]
 \centering
 \includegraphics[width=0.96\textwidth]{fig1_nk_phase_diagram.pdf}
-\caption{Phase diagram of the helicity modulus $\Upsilon(b)$ versus inverse temperature $b$ for the two-dimensional cosine XY and Villain models (schematic horizontal scale; $b_c^{\Vil} = \beta_c(J_{\nn})/\pi^2$ for Villain). (a)~Prior results controlled the disordered phase $(0, b_c)$, isolated critical observables at $b = b_c$, and the large-$b$ spin-field limit on $[b_0, \infty)$~\cite{Ope26a,Ope26b,Ope26c,Ope26d,Ope26e,Ope26f}, leaving the stiffness jump, cusp, twisted-torus formula, and intermediate phase $(b_c, b_0)$ open. (b)~Theorems~\ref{thm:nk-jump}--\ref{thm:villain} establish the discontinuous jump $0 \to 2/\pi$, the exact square-root cusp with $A_{\XY}\cdot C_{\NK} = 1$, the exact square-torus jump $0.636508\ldots$, $C^1$ strict monotonicity, zero-logarithm algebraic decay, and full imaginary-GMC scaling limit $V_{\Upsilon(b), D}$ across all of $(b_c, \infty)$.}
+\caption{Phase diagram of the helicity modulus $\Upsilon(b)$ versus inverse temperature $b$ for the two-dimensional cosine XY and Villain models (schematic horizontal scale; $b_c^{\Vil} = \beta_c(J_{\nn})/\pi^2$ for Villain). (a)~Prior results controlled the disordered phase $(0, b_c)$, isolated critical observables at $b = b_c$, and the large-$b$ spin-field limit on $[b_0, \infty)$~\cite{Ope26a,Ope26b,Ope26c,Ope26d,Ope26e,Ope26f} (as well as large-$b$ Villain two-point asymptotics~\cite{PW26}), leaving the stiffness jump, cusp, twisted-torus formula, and intermediate phase $(b_c, b_0)$ open. (b)~Theorems~\ref{thm:nk-jump}--\ref{thm:villain} establish the discontinuous jump $0 \to 2/\pi$, the exact square-root cusp with $A_{\XY}\cdot C_{\NK} = 1$, the exact square-torus jump $0.636508\ldots$, $C^1$ strict monotonicity, zero-logarithm algebraic decay, and full imaginary-GMC scaling limit $V_{\Upsilon(b), D}$ across all of $(b_c, \infty)$.}
 \label{fig:phase-diagram}
 \end{figure}
 
@@ -133,7 +133,7 @@ In 1977, Nelson and Kosterlitz~\cite{NK77} derived the central quantitative pred
 \item across the entire low-temperature phase $b > b_c$, spin-spin correlations decay as pure power laws with exponent $\eta(b) = (2\pi\Upsilon(b))^{-1} \in (0, 1/4)$ without logarithmic factors, and the normalized macroscopic spin field converges to the imaginary Gaussian multiplicative chaos of stiffness $\Upsilon(b)$.
 \end{enumerate}
 
-Rigorous work on the transition began with the proof of the BKT phase transition for the cosine XY and Villain models by Fr\"ohlich and Spencer~\cite{FS81}. Later progress relied on dual integer-valued height models, random-cluster methods, and multiscale renormalization group (RG) methods~\cite{Fal13,KP17,NW18,NW19,JSW20,AHPS22,vEL23,Lam22,Lam23,GS24,BPR24a,BPR24b,DL26}. Six recent papers~\cite{Ope26a,Ope26b,Ope26c,Ope26d,Ope26e,Ope26f} then proved the BKT scaling limit for discrete Gaussian heights up to roughening (with infinite right derivative at $\beta_c$) and for cosine XY and Villain spin fields at sufficiently large inverse temperature $b \ge b_0$~\cite{Ope26f}. They also established the critical XY exponent $\eta(b_c) = 1/4$~\cite{Ope26c}, the critical logarithmic factor $C_{b_c}(r) = B_{\XY} r^{-1/4}(\log r)^{1/8}(1 + o(1))$~\cite{Ope26b}, the critical center magnetization~\cite{Ope26e}, the critical spin-field limit to imaginary Gaussian multiplicative chaos of stiffness $2/\pi$~\cite{Ope26d}, and the massive-side essential singularity $\sqrt{b_c - b}\log \xi(b) \to A_{\XY}$ as $b \uparrow b_c$~\cite{Ope26a}.
+Rigorous work on the transition began with the proof of the BKT phase transition for the cosine XY and Villain models by Fr\"ohlich and Spencer~\cite{FS81}. Later progress relied on dual integer-valued height models, random-cluster methods, and multiscale renormalization group (RG) methods~\cite{Fal13,KP17,NW18,NW19,JSW20,AHPS22,vEL23,Lam22,Lam23,GS24,BPR24a,BPR24b,Par25,DL26}. Six recent papers~\cite{Ope26a,Ope26b,Ope26c,Ope26d,Ope26e,Ope26f} then proved the BKT scaling limit for discrete Gaussian heights up to roughening (with infinite right derivative at $\beta_c$) and for cosine XY and Villain spin fields at sufficiently large inverse temperature $b \ge b_0$~\cite{Ope26f}. They also established the critical XY exponent $\eta(b_c) = 1/4$~\cite{Ope26c}, the critical logarithmic factor $C_{b_c}(r) = B_{\XY} r^{-1/4}(\log r)^{1/8}(1 + o(1))$~\cite{Ope26b}, the critical center magnetization~\cite{Ope26e}, the critical spin-field limit to imaginary Gaussian multiplicative chaos of stiffness $2/\pi$~\cite{Ope26d}, and the massive-side essential singularity $\sqrt{b_c - b}\log \xi(b) \to A_{\XY}$ as $b \uparrow b_c$~\cite{Ope26a}. In parallel, Park and Wu~\cite{PW26} developed a renormalization group analysis of a marginal line-defect observable in the dual discrete Gaussian model (building on~\cite{BPR24a,BPR24b,Par25}) to establish sharp, rotation-invariant infinite-volume two-point spin asymptotics for the two-dimensional Villain model at sufficiently large inverse temperature $b \ge b_0(n)$ for all nonzero integer charges $n \in \bZ\setminus\{0\}$, with explicit $O(1/\log\|x-y\|)$ error.
 
 Figure~\ref{fig:phase-diagram} compares that prior picture with what we prove here: the universal jump, square-root cusp, $C^1$ regularity, and strict monotonicity of $\Upsilon(b)$; the cross-transition product $A_{\XY}\cdot C_{\NK} = 1$; the Prokof'ev--Svistunov--Hasenbusch twisted-torus jump on rectangular and square tori; and the closure of the intermediate low-temperature region $(b_c, b_0)$ left open in~\cite[Section~1.2]{Ope26f} for both the cosine XY and Villain models.
 
@@ -271,6 +271,10 @@ S_{\Vil, b, n} := n^{-2}\sum_{x\in D_n^\circ} C_{\Vil}^{\fld}(b)\, e^{G_n(x, x)/
 converges in law in $H_{\loc}^{-3}(D)$ with all mixed smeared moments to $V_{\Upsilon^{\Vil}(b), D}$, extending the coefficient bridge $K_{\mathrm{Villain}}(b) = \beta_{\eff}(J_{\nn}, \pi^2 b)/\pi^2$ of~\cite[Theorem~1.3]{Ope26f} from $[b_0(\mathrm{Villain}), \infty)$ to all of $(b_c^{\Vil}, \infty)$.
 \end{enumerate}
 \end{theorem}
+
+\begin{remark}
+For the Villain model at sufficiently large inverse temperature $b \ge b_0(n)$, Park and Wu~\cite[Theorem~1.1 and Corollary~9.7]{PW26} independently established sharp, rotation-invariant infinite-volume two-point asymptotics for all nonzero integer charges $n \in \bZ\setminus\{0\}$, with effective stiffness $b + O_n(e^{-cb})$ and explicit $O(1/\log\|x-y\|)$ error, via an RG analysis of a marginal line-defect observable in the dual discrete Gaussian model. Theorem~\ref{thm:villain}(3) establishes the charge-$1$ power-law asymptotic and the full imaginary-GMC spin-field scaling limit across the entire rough phase $(b_c^{\Vil}, \infty)$ down to $b_c^{\Vil}$ and identifies the decay exponent explicitly with the thermodynamic helicity modulus $\Upsilon^{\Vil}(b)$.
+\end{remark}
 
 \subsection{Organization of the paper}\label{subsec:structure}
 
@@ -1341,7 +1345,7 @@ Do the universal jump $\Upsilon(b_c) = 2/\pi$, the square-root cusp with $A\cdot
 \end{openquestion}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+We acknowledge correspondence with Jiwoon Park. This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
 
 \begin{thebibliography}{99}
 \raggedright
@@ -1489,6 +1493,18 @@ OpenAI,
 \emph{BKT universality for height and planar spin fields},
 September 24, 2026,
 \url{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/BKT-universality-for-height-and-planar-spin-fields-September-24-2026/paper.pdf}
+
+\bibitem[Par25]{Par25}
+J.~Park,
+\emph{Central limit theorem for multi-point functions of the 2d discrete Gaussian model at high temperature},
+Comm. Math. Phys. \textbf{406} (2025), no.~10, 234,
+doi:\href{https://doi.org/10.1007/s00220-025-05396-1}{10.1007/s00220-025-05396-1};
+\href{https://arxiv.org/abs/2211.14367}{arXiv:2211.14367v2}.
+
+\bibitem[PW26]{PW26}
+J.~Park and W.~Wu,
+\emph{Two dimensional Villain model in the BKT phase},
+\href{https://arxiv.org/abs/2610.10083}{arXiv:2610.10083v1} (2026).
 
 \bibitem[PS00]{PS00}
 N.~V.~Prokof'ev and B.~V.~Svistunov,
