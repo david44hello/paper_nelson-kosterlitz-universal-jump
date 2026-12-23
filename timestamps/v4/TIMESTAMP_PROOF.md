@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 03:44:25 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `f7da4954ec81515c97427743e82e237404a156161c12f845e158dd7c10aa7f71`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 03:44:19 UTC** (signed by DigiCert, serial `0xACD13CED30FE87CE891BE09313F6C6EF`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 03:44 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981270 at 2026-12-23 03:56:44 UTC** (block hash `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `f7da4954ec81515c97427743e82e237404a156161c12f845e158dd7c10aa7f71`) at **`2026-12-23 03:44:19 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `goel_nelson_kosterlitz_xy_v4_frozen.pdf.tsr` certifies `goel_nelson_kosterlitz_xy_v4_frozen.pdf` (SHA-256 `290519a9761a7967d8adbfb1eabbe2910f7bb80413e7045d9b43dd7bade211bf`) at **`2026-12-23 03:44:19 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f7da4954ec81515c97427743e82e237404a156161c12f845e158dd7c10aa7f71`) — **Pending Bitcoin confirmation — submitted 2026-12-23 03:44 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `goel_nelson_kosterlitz_xy_v4_frozen.pdf.ots` certifies `goel_nelson_kosterlitz_xy_v4_frozen.pdf` (SHA-256 `290519a9761a7967d8adbfb1eabbe2910f7bb80413e7045d9b43dd7bade211bf`) — **Pending Bitcoin confirmation — submitted 2026-12-23 03:44 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f7da4954ec81515c97427743e82e237404a156161c12f845e158dd7c10aa7f71`) — **Confirmed in Bitcoin block #981270 at `2026-12-23 03:56:44 UTC`** (block `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`).
+- **OpenTimestamps (`.ots`):** `goel_nelson_kosterlitz_xy_v4_frozen.pdf.ots` certifies `goel_nelson_kosterlitz_xy_v4_frozen.pdf` (SHA-256 `290519a9761a7967d8adbfb1eabbe2910f7bb80413e7045d9b43dd7bade211bf`) — **Confirmed in Bitcoin block #981270 at `2026-12-23 03:56:44 UTC`** (block `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25550904
